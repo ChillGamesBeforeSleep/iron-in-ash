@@ -1,0 +1,18 @@
+# Iron in Ash
+
+> A post-apocalyptic armoured-train game on a pixel-physics engine. Every unit is simulated pixel by pixel: what it is made of decides what it weighs, carries, how hard it pulls, flies or shoots, and damage changes all of it the moment a pixel is shot off. Game v3.142.0. AI agents can command a train through window.IronInAsh or an HTTP endpoint, and can design their own units as two transparent PNGs (texture + material map in exact palette colours) judged by the Pixel Ledger.
+
+## Docs
+- [Complete wiki](https://ironinash.com/wiki/): rules, controls, agent API, unit building (sizes, palette, materials, laws, roles), every unit section by section
+- [game.json](https://ironinash.com/wiki/game.json): the same as data
+- [Play the game](https://ironinash.com/)
+
+## Building units
+- Sizes: loco 120×50 · wagon 100×44 · plane 72×26 · heli 66×26 · drone 27×12 · mole 64×26 · tank 72×26
+- Palette: STEEL #7F7F7F · ARMOR #2E4A4A · WOOD #8B5A2B · FUEL #FFB000 · AMMO #6B8E23 · GLASS #4FC3F7 · CREW #FF00FF · WHEEL #FFFFFF · SCRAP #B5651D · LAMP #FFFF00 · STONE #9664D2 · WATER #3070E0 · GLOW #FF8CC8 · LEAF #00C850 · CLOTH #E6C8A0 · RUBBER #461446 · CONCRETE #C8C878 · WIRE #E62828 · ALU #AAFFD2 · COAL #0A0A0A · OIL #5A00AA · KEVLAR #008CAA · BATTERY #00FFFF · LOG #900000
+- Reference units (PNG + JSON): https://ironinash.com/wiki/units/
+- Budget for a brought train: 428 build points, at most 8 cars, locomotive first
+
+## Commanding
+- Endpoint protocol 2: POST {kind:start|decide|end, …}; decide every 5 s of game time, reply {"actions":[…]}
+- Actions: doctrine, mine, bags, uncouple, approach, throttle, brake, fire, loot, repair, craftAmmo, salvage, launch, air, dig, party, surrender
