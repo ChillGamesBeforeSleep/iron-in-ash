@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iron in Ash · free armoured train game · v3.236.0</title>
+<meta name="description" content="Drive an armoured train where every pixel has a material. It burns, bends, leaks and breaks. Free in your browser, on a computer, nothing to install.">
+<meta name="author" content="Side Effect Studio">
+<meta name="copyright" content="© 2026 Side Effect Studio / Raitis Jānis Raitums. All Rights Reserved.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Iron in Ash"><meta property="og:title" content="Iron in Ash: a free armoured train game">
+<meta property="og:description" content="Drive an armoured train where every pixel has a material. It burns, bends, leaks and breaks. Play free in your browser, on a computer.">
+<meta property="og:image" content="https://ironinash.com/share/og.jpg?v=29863191e1"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="IRON IN ASH over two armoured trains that fight on a broken bridge at sunset"><meta name="twitter:image" content="https://ironinash.com/share/og.jpg?v=29863191e1"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Iron in Ash"><meta name="twitter:description" content="Drive an armoured train where every pixel has a material. It burns, bends, leaks and breaks. Free in your browser, on a computer.">
+<link rel="canonical" href="https://ironinash.com/"><meta property="og:url" content="https://ironinash.com/">
+<link rel="preload" as="image" href="battle/still.webp">
+<link rel="preload" as="fetch" crossorigin="anonymous" fetchpriority="low" href="pics/97d4706cbd.bin">
+<link rel="alternate" type="text/html" title="AI-readable wiki" href="wiki/"><link rel="alternate" type="application/json" href="wiki/game.json">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.75e59b81d5.css">
+</head>
+<body class="title" style="--still:url(battle/still.webp)">
+<canvas id="view" aria-label="Game view"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="top" class="hud">
+<div class="box" id="tpanel"><div id="res"></div><div id="msgbox"><div id="status"></div><div id="goal" aria-live="polite"></div></div><div id="zonebox"><div id="legtxt"></div><div id="skyrow"></div></div>
+<div id="line"><canvas id="map" height="26" aria-label="Route map: amber above the line are sites to loot, marks under it are obstacles and buried things, the stele at its end is the station, white is your train"></canvas><b id="togo" title="To the station"></b></div></div>
+</div>
+<div id="viewbar" class="hud box" role="toolbar" aria-label="View">
+<button type="button" class="vb" id="vbMenu" title="Menu: settings, controls, surrender (Esc)">≡ MENU</button>
+<span class="vl" title="How fine the photo on a unit is drawn (backtick key)">TEXTURE</span><button type="button" class="vb vbt" data-tex="1" aria-pressed="false" title="1:1 — one colour to a game pixel (backtick key cycles)">1:1</button><button type="button" class="vb vbt" data-tex="2" aria-pressed="false" title="1:4 — four texture pixels to a game pixel (backtick key cycles)">1:4</button><button type="button" class="vb vbt" data-tex="4" aria-pressed="false" title="1:16 — sixteen texture pixels to a game pixel (backtick key cycles)">1:16</button><button type="button" class="vb vbt" data-tex="8" aria-pressed="false" title="DRAWN 1:1 — units drawn in game pixels from their photo: seams, edges and wheels kept clear (backtick key cycles)">DRAWN</button>
+<span class="vl">ZOOM</span><button type="button" class="vb" id="vbZm" title="Zoom out (-)" aria-label="Zoom out">−</button><b id="vbZ" title="Back to automatic zoom (Z)">AUTO</b><button type="button" class="vb" id="vbZp" title="Zoom in (+)" aria-label="Zoom in">+</button>
+<span class="vl vlf">SPEED</span><button type="button" class="vb vbf" data-ff="1" aria-pressed="true" title="Normal speed ( [ )">×1</button><button type="button" class="vb vbf" data-ff="2" aria-pressed="false" title="Twice as fast ( ] ). Back to ×1 by itself when danger comes">×2</button><button type="button" class="vb vbf" data-ff="4" aria-pressed="false" title="Four times as fast ( ] ). Back to ×1 by itself when danger comes">×4</button>
+<button type="button" class="vb" id="vbWiki" title="Wiki: every unit, train, enemy, material and rule, read live from the game (H)" style="margin-left:8px">WIKI</button><button type="button" class="vb" id="vbDev" aria-pressed="false" title="Playtest panel (F2)">PLAYTEST</button>
+</div>
+<div id="crew" class="hud box" aria-label="Crew"></div>
+<div id="msgs"><div id="alarm" hidden></div><div id="alert" class="hud" hidden role="alert"></div><div id="mission" hidden role="status"></div></div>
+<div id="board" class="hud" aria-label="Messages">
+<div class="br bl"><i>LOOT</i><div><div id="lsum"></div><div id="logl" class="lg"></div></div></div>
+<div class="br bl"><i>NOW</i><div><div id="log" class="lg"></div><div id="zhint" hidden></div></div></div>
+<div class="br bl"><i>WARNING</i><div id="logw" class="lg"></div></div>
+<div class="br"><i>DO</i><div id="prompt"></div></div>
+<div class="br ba" hidden><i>SPIDER</i><div id="arabar" role="toolbar" aria-label="Arachne"></div></div>
+<div class="br bk"><i>KEYS</i><div id="keys"></div></div>
+</div>
+<div id="tip" class="hud" hidden role="status" aria-live="polite"></div>
+<div id="building" hidden role="status"><span>BUILDING THE LINE</span></div>
+<noscript><style>#overlay,#tstill{display:none}</style><p>Drive an armoured train where every pixel has a material: it burns, bends, leaks and breaks. Iron in Ash is free, runs in the browser of a computer and needs JavaScript to play. For AI agents and builders, everything about the game, readable without it: <a href="wiki/">the complete wiki</a> · <a href="wiki/game.json">game.json</a> · <a href="llms.txt">llms.txt</a></p></noscript>
+<div id="trainbar" class="hud"></div>
+<div id="tstill" class="on" aria-hidden="true"></div>
+<div id="overlay"><div class="panel home" id="panel"><h1 class="vh">Iron in Ash</h1><div class="hx still" aria-hidden="true"><p class="blogo">IRON<small>IN</small>ASH</p></div><nav class="load" inert>
+<div class="hb"><button class="go main" type="button">NEW RUN <small>LOADING</small></button></div>
+<div class="hm"><button type="button"><b>BLACKSITE 09</b><span>the fortress hill</span></button><button type="button"><b>ARENA</b><span>duels, AI agents</span></button><button type="button"><b>WIKI</b><span>units and rules</span></button><button type="button"><b>HOW TO PLAY</b><span>one page</span></button><button type="button"><b>HIGH SCORES</b><span>ranked, unranked</span></button><button type="button"><b>SETTINGS</b><span>picture, sound</span></button></div>
+<footer><p>v3.236.0 · © 2026 Iron in Ash</p></footer></nav></div></div>
+<aside id="dev" hidden aria-label="Playtest panel">
+<header><div><h2>v3.236.0 · tools</h2><h1>PLAYTEST</h1></div><button class="ub2" id="devClose" type="button">Close</button></header>
+<div id="devStats" class="dstats"></div>
+<section><h3>Test controls</h3>
+<div class="row"><span class="dl">Speed</span><span class="seg" id="devTs"><button type="button" data-ts=".25">¼×</button><button type="button" data-ts=".5">½×</button><button type="button" data-ts="1" aria-pressed="true">1×</button><button type="button" data-ts="2">2×</button></span></div>
+<div class="row" style="margin-top:6px"><label class="chk"><input type="checkbox" id="devGod"> No damage</label><label class="chk"><input type="checkbox" id="devCalm"> No hazards</label><label class="chk"><input type="checkbox" id="devAuto"> Autopilot</label></div>
+<div class="row" style="margin-top:6px"><label class="dl"><input type="checkbox" id="devCave"> Cavern leg (next run)</label></div>
+<div class="row" style="margin-top:6px"><label class="dl" for="devBiome">Force biome</label><select id="devBiome" class="dsel"><option value="">Auto (map)</option><option value="waste">Wasteland</option><option value="city">Dead city</option><option value="canyon">Rockfall canyon</option><option value="acid">Acid rain</option><option value="lava">Lava fields</option><option value="salt">Shipbreaker flats</option></select></div>
+</section>
+<section><h3>Spawn</h3><div class="dgrid">
+<button class="ub2" type="button" data-sp="drone">Drone</button><button class="ub2" type="button" data-sp="heavy">Heavy drone</button><button class="ub2" type="button" data-sp="plane">Attack plane</button><button class="ub2" type="button" data-sp="heli">Gunship</button><button class="ub2" type="button" data-sp="pxdrone">Pixel drone</button><button class="ub2" type="button" data-sp="tank">Raider tank</button><button class="ub2" type="button" data-sp="arachne">Arachne</button><button class="ub2" type="button" data-sp="arachne-ally">Arachne (yours)</button><button class="ub2" type="button" data-sp="arachne-off">Arachne (offline)</button><button class="ub2" type="button" data-sp="wasp-carrier">Wasp carrier</button><button class="ub2" type="button" data-sp="wasp-hive">Drone hive</button><button class="ub2" type="button" data-sp="driller">+ Excavator rig</button><button class="ub2" type="button" data-sp="rocks">Rockfall ×5</button>
+<button class="ub2" type="button" data-sp="obstacle">Obstacle ahead</button><button class="ub2" type="button" data-sp="fire">Fire on a car</button><button class="ub2" type="button" data-sp="blast">Blast a car</button>
+<button class="ub2" type="button" data-sp="res">+10 of each</button><button class="ub2" type="button" data-sp="crew">+1 crew</button><button class="ub2" type="button" data-sp="fix">Repair all</button>
+<button class="ub2" type="button" data-sp="station">Jump to station</button><button class="ub2" type="button" data-sp="ahead">Skip 500 m</button><button class="ub2" type="button" data-sp="wagon">+ random wagon</button>
+</div></section>
+<section><h3>Balance <small id="devChanged"></small></h3><div id="devKnobs"></div>
+<div class="row" style="margin-top:8px"><button class="ub2" type="button" id="devResetAll">Reset all to default</button></div></section>
+<section><h3>Match report</h3>
+<p class="dp">Records events, a snapshot every 10 s, damage by source and your balance changes. Copy it and paste it to Claude after a session.</p>
+<div class="row"><button class="go" type="button" id="devCopy" style="font-size:17px;padding:4px 12px">COPY REPORT</button><button class="ub2" type="button" id="devClear">Clear log</button></div>
+<textarea id="devOut" aria-label="Report text" hidden></textarea>
+<div id="devTail" class="dtail"></div>
+</section>
+</aside>
+<aside id="ws" hidden aria-label="Unit Forge">
+<header><div><h2>v3.236.0 · tools</h2><h1>UNIT FORGE</h1></div><button class="ub2" id="wsBack" type="button">← Back</button></header>
+<div class="row fgtop"><div class="fld"><label for="fgUnit">Unit</label><select id="fgUnit"></select></div><button class="ub2" id="fgNew" type="button">+ New unit</button></div>
+<ol class="steps" id="fgSteps" aria-label="Steps"></ol>
+<section class="tut" id="fgTut" aria-live="polite"></section>
+<div id="fgBody"></div>
+<section id="fgViewSec">
+<h3><span id="fgViewTitle">Pixel view</span> <span class="seg" id="wsView"><button type="button" data-v="look">Texture</button><button type="button" data-v="both" aria-pressed="true">Both</button><button type="button" data-v="mat">Material</button></span></h3>
+<canvas id="wsZoom"></canvas>
+<p class="note" id="fgViewHint"></p>
+</section>
+<section><h3>Checklist <small id="fgCount"></small></h3><ul class="rep" id="wsRep"></ul></section>
+<div class="fgnav"><button class="ub2" id="fgPrev" type="button">← Back</button><button class="go" id="fgNext" type="button">NEXT →</button></div>
+<input type="file" id="fgImport" accept="application/json,.json" hidden>
+</aside>
+<script src="game.3c9e305180.js"></script>
+</body>
+</html>
